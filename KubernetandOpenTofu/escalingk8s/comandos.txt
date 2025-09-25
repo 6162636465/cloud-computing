@@ -1,0 +1,5 @@
+docker buildx build \
+  --platform linux/arm64,linux/amd64 \
+  --build-arg VITE_API_URL="http://192.168.56.1:8000" \
+  -t javieros157/todo-frontend:v2 \
+  --push .
